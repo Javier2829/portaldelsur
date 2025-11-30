@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal del Sur</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#inicio">
+                <img src="assets/logo.jpeg" alt="Portal del Sur Logo" class="navbar-logo me-2">
+                Portal del Sur
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-nosotros">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menú</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <button class="btn btn-outline-light btn-sm" id="themeToggle" title="Cambiar tema">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center text-white">
+                    <h1 class="display-3 fw-bold mb-4">Bienvenido a Portal del Sur Restaurante</h1>
+                    <p class="lead mb-4">Sabores auténticos que despiertan tus sentidos</p>
+                    <div class="d-flex flex-column flex-sm-row gap-2 gap-sm-2 justify-content-center">
+                        <a href="#menu" class="btn btn-primary btn-lg">
+                            <i class="bi bi-menu-button-wide me-2"></i>Ver Menú
+                        </a>
+                        <a href="#contacto" class="btn btn-outline-light btn-lg">
+                            <i class="bi bi-telephone me-2"></i>Reservar Mesa
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="sobre-nosotros" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Restaurante"
+                        class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Sobre Nosotros</h2>
+                    <p class="lead">Somos una empresa joven que lleva en el mercado más de 10 años al servicio, en los
+                        cuales hemos estado en constante crecimiento tanto de infraestructura como en el
+                        perfeccionamiento de nuestros productos, manejamos herramientas como las Buenas Prácticas de
+                        Manufactura permitiéndonos elevar nuestra calidad y a la vez ganando reconocimiento dentro del
+                        medio gastronómico y hotelero por nuestra excelencia en servicio y calidad.</p>
+                    <p>Local cálido, limpio y familiar en donde pasará un espacio de tiempo inolvidable.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-award-fill text-primary fs-3 me-3"></i>
+                                <div>
+                                    <h5>Calidad Premium</h5>
+                                    <p class="text-muted mb-0">Ingredientes seleccionados</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-people-fill text-primary fs-3 me-3"></i>
+                                <div>
+                                    <h5>Ambiente Acogedor</h5>
+                                    <p class="text-muted mb-0">Experiencia única</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Nuestro Menú</h2>
+                <p class="lead text-muted">Deliciosas opciones para todos los gustos</p>
+            </div>
+
+            <!-- Tabs para categorías -->
+            <ul class="nav nav-pills justify-content-center mb-4" id="menuTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="entradas-tab" data-bs-toggle="pill" data-bs-target="#entradas"
+                        type="button" role="tab">
+                        Entradas
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="platos-tab" data-bs-toggle="pill" data-bs-target="#platos"
+                        type="button" role="tab">
+                        Platos Principales
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="postres-tab" data-bs-toggle="pill" data-bs-target="#postres"
+                        type="button" role="tab">
+                        Postres
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="bebidas-tab" data-bs-toggle="pill" data-bs-target="#bebidas"
+                        type="button" role="tab">
+                        Bebidas
+                    </button>
+                </li>
+            </ul>
+
+            <!-- Contenido de las tabs -->
+            <div class="tab-content" id="menuTabsContent">
+                <!-- Entradas -->
+                <div class="tab-pane fade show active" id="entradas" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400"
+                                    class="card-img-top" alt="Entrada">
+                                <div class="card-body">
+                                    <h5 class="card-title">Ensalada César</h5>
+                                    <p class="card-text text-muted">Lechuga fresca, pollo, crutones y aderezo especial
+                                    </p>
+                                    <h5 class="text-primary">$12.000</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1574781330858-0e4368e4a4e0?w=400"
+                                    class="card-img-top" alt="Entrada">
+                                <div class="card-body">
+                                    <h5 class="card-title">Bruschetta Italiana</h5>
+                                    <p class="card-text text-muted">Pan tostado con tomate, albahaca y mozzarella</p>
+                                    <h5 class="text-primary">$9.000</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70946?w=400"
+                                    class="card-img-top" alt="Entrada">
+                                <div class="card-body">
+                                    <h5 class="card-title">Sopa del Día</h5>
+                                    <p class="card-text text-muted">Sopa casera preparada diariamente</p>
+                                    <h5 class="text-primary">$8.500</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Platos Principales -->
+                <div class="tab-pane fade" id="platos" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400"
+                                    class="card-img-top" alt="Plato">
+                                <div class="card-body">
+                                    <h5 class="card-title">Salmón a la Parrilla</h5>
+                                    <p class="card-text text-muted">Salmón fresco con verduras al vapor</p>
+                                    <h5 class="text-primary">$24.500</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400"
+                                    class="card-img-top" alt="Plato">
+                                <div class="card-body">
+                                    <h5 class="card-title">Pasta Carbonara</h5>
+                                    <p class="card-text text-muted">Pasta italiana con tocino y crema</p>
+                                    <h5 class="text-primary">$18.000</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1558030137-7e0b0c1b2b5e?w=400"
+                                    class="card-img-top" alt="Plato">
+                                <div class="card-body">
+                                    <h5 class="card-title">Filete Mignon</h5>
+                                    <p class="card-text text-muted">Corte premium con papas y vegetales</p>
+                                    <h5 class="text-primary">$35.000</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="tab-pane fade" id="postres" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400"
+                                    class="card-img-top" alt="Postre">
+                                <div class="card-body">
+                                    <h5 class="card-title">Tiramisú</h5>
+                                    <p class="card-text text-muted">Postre italiano tradicional</p>
+                                    <h5 class="text-primary">$10.000</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400"
+                                    class="card-img-top" alt="Postre">
+                                <div class="card-body">
+                                    <h5 class="card-title">Cheesecake</h5>
+                                    <p class="card-text text-muted">Tarta de queso con frutos rojos</p>
+                                    <h5 class="text-primary">$9.900</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23da34?w=400"
+                                    class="card-img-top" alt="Postre">
+                                <div class="card-body">
+                                    <h5 class="card-title">Brownie con Helado</h5>
+                                    <p class="card-text text-muted">Brownie caliente con helado de vainilla</p>
+                                    <h5 class="text-primary">$11.500</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bebidas -->
+                <div class="tab-pane fade" id="bebidas" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400"
+                                    class="card-img-top" alt="Bebida">
+                                <div class="card-body">
+                                    <h5 class="card-title">Vino Tinto</h5>
+                                    <p class="card-text text-muted">Selección de vinos premium</p>
+                                    <h5 class="text-primary">$15.99</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400"
+                                    class="card-img-top" alt="Bebida">
+                                <div class="card-body">
+                                    <h5 class="card-title">Cócteles Especiales</h5>
+                                    <p class="card-text text-muted">Cócteles artesanales únicos</p>
+                                    <h5 class="text-primary">$12.99</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400"
+                                    class="card-img-top" alt="Bebida">
+                                <div class="card-body">
+                                    <h5 class="card-title">Café Especial</h5>
+                                    <p class="card-text text-muted">Café de especialidad y espresso</p>
+                                    <h5 class="text-primary">$5.99</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Galería</h2>
+                <p class="lead text-muted">Momentos especiales en nuestro restaurante</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600"
+                        class="img-fluid rounded shadow-sm" alt="Galería">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600"
+                        class="img-fluid rounded shadow-sm" alt="Galería">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600"
+                        class="img-fluid rounded shadow-sm" alt="Galería">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600"
+                        class="img-fluid rounded shadow-sm" alt="Galería">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600"
+                        class="img-fluid rounded shadow-sm" alt="Galería">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1552569973-610b6198a4fe?w=600"
+                        class="img-fluid rounded shadow-sm" alt="Galería">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Contacto</h2>
+                <p class="lead text-muted">Reserva tu mesa o contáctanos</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4 class="card-title mb-4">Información de Contacto</h4>
+                            <div class="mb-3">
+                                <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                                <strong>Dirección:</strong> Longitudinal Sur 901 - Collipulli
+                            </div>
+                            <div class="mb-3">
+                                <i class="bi bi-telephone-fill text-primary me-2"></i>
+                                <strong>Teléfono:</strong> +56 9 78200497
+                            </div>
+                            <div class="mb-3">
+                                <i class="bi bi-envelope-fill text-primary me-2"></i>
+                                <strong>Email:</strong> marcela.latorre@portaldelsur.vip
+                            </div>
+                            <div class="mb-3">
+                                <i class="bi bi-clock-fill text-primary me-2"></i>
+                                <strong>Horario:</strong><br>
+                                Lunes - Viernes: 12:00 PM - 10:00 PM<br>
+                                Sábado - Domingo: 11:00 AM - 11:00 PM
+                            </div>
+                            <div class="mt-4">
+                                <a href="https://www.facebook.com/hosteriaportaldelsurcolli901"
+                                    class="btn btn-primary me-2">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="https://www.instagram.com/portaldelsur_restaurant/"
+                                    class="btn btn-primary me-2">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="https://wa.me/56978200497" class="btn btn-primary" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <i class="bi bi-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4 class="card-title mb-4">Formulario de Reserva</h4>
+                            <form id="reservaForm" action="https://formsubmit.co/wild2829@gmail.com" method="POST">
+                                <!-- Campos ocultos para FormSubmit -->
+                                <input type="hidden" name="_subject" value="Nueva Reserva - Portal del Sur Restaurante">
+                                <input type="hidden" name="_captcha" value="false">
+                                <input type="hidden" name="_next" value="">
+                                <input type="hidden" name="_template" value="table">
+                                <input type="hidden" name="_cc" value="">
+                                <div class="mb-3">
+                                    <label for="nombre" class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="telefono" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="telefono" name="telefono" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="fecha" class="form-label">Fecha</label>
+                                    <input type="date" class="form-control" id="fecha" name="fecha" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="hora" class="form-label">Hora</label>
+                                    <input type="time" class="form-control" id="hora" name="hora" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="personas" class="form-label">Número de Personas</label>
+                                    <select class="form-select" id="personas" name="personas" required>
+                                        <option value="">Seleccione...</option>
+                                        <option value="1">1 persona</option>
+                                        <option value="2">2 personas</option>
+                                        <option value="3">3 personas</option>
+                                        <option value="4">4 personas</option>
+                                        <option value="5+">5 o más personas</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mensaje" class="form-label">Mensaje (opcional)</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="3"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">
+                                    <i class="bi bi-send me-2"></i>Enviar Reserva
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Portal del Sur - Restaurante. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/portaldelsur_restaurant/" class="text-white me-3"><i
+                            class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- JavaScript Personalizado -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
